@@ -1,5 +1,6 @@
-Entities that are affected by the noose are stored in a json file in **data/noose_entities.**  
+Entities that are affected by the noose are stored in a json file in **data/noose_entities.** (folder)    
 Datapacks can be created to add onto the list and allow for modded entities to be strung up too.  
+You can name the file anything you want. preferably something unique.  
 
 Example of the entity list shipped with the mod : 
 
