@@ -1,4 +1,4 @@
-Entities that are affected by the noose are stored in a json file in **data/noose_entities.** (folder)    
+Entities that are affected by the noose are stored in a json file in **data/hangman/noose_entities/**. (folder)    
 Datapacks can be created to add onto the list and allow for modded entities to be strung up too.  
 You can name the file anything you want. preferably something unique.  
 
