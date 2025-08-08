@@ -4,7 +4,7 @@
 
 
 ## Hangman is a halloween-themed, spooky decoration mod !  
-Craft a Noose, Hang it on a chain, or anywhere on the underside of a block, and lure skeletons or other mobs into your trap !  
+Craft a Noose, hang it on a chain, hang it on another noose to make it longer, or anywhere on the underside of a block, and lure skeletons or other mobs into your trap !  
 
 Any undead mob will be stuck as decoration in the noose.  
-Any other mob will suffer damage, and eventually die from a lack of oxygen.  
+Any other mob will suffer damage, and eventually die from a lack of oxygen (default=off).  
